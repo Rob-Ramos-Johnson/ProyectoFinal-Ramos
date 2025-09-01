@@ -1,0 +1,10 @@
+[
+  { "id": 1, "nombre": "Pizza", "precio": 3500, "imagen": "imagenes/pizza.png" },
+  { "id": 2, "nombre": "Hamburguesa", "precio": 2800, "imagen": "imagenes/hamburguesa.png" },
+  { "id": 3, "nombre": "Empanadas", "precio": 2500, "imagen": "imagenes/empanadas.png" },
+  { "id": 4, "nombre": "Ensalada César", "precio": 3000, "imagen": "imagenes/Ensalada_Cesar.png" },
+  { "id": 5, "nombre": "Papas Fritas", "precio": 1500, "imagen": "imagenes/papas_fritas.png" },
+  { "id": 6, "nombre": "Gaseosa", "precio": 1200, "imagen": "imagenes/gaseosa.png" },
+  { "id": 7, "nombre": "Agua Mineral", "precio": 1000, "imagen": "imagenes/Agua_mineral.png" }
+]
+                                

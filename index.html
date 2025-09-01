@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulador Restaurante</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Simulador de Restaurante</h1>
+  </header>
+
+  <main>
+    <section class="menu-section">
+      <h2>Menú</h2>
+      <ul id="menu-list"></ul>
+    </section>
+
+    <section class="order-section">
+      <h2>Tu Pedido</h2>
+      <ul id="order-list"></ul>
+
+      <div class="total-container">
+        <p>Subtotal: <span id="subtotal">$0.00</span></p>
+        <p>Propina (10%): <span id="tip">$0.00</span></p>
+        <p><strong>Total a pagar: <span id="total">$0.00</span></strong></p>
+        <button id="pay-btn">Pagar</button>
+        <p id="message" class="message"></p>
+      </div>
+
+      <button id="clear-btn" class="clear-btn">Limpiar Pedido</button>
+    </section>
+  </main>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
